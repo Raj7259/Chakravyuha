@@ -1,11 +1,18 @@
 {
-  "current_episode": 1,
+  "current_episode": 2,
   "loka": "Naga Loka",
   "active_bonds": [
     "Rajashekhara is bound by a sacred oath to guard the subterranean seal",
     "Nagasundari suspects an inner betrayal inside the court",
     "Somashekhara's loyalty remains untested as the eclipse deepens"
   ],
-  "last_cliffhanger": "The ancient seal in Naga Loka cracked before dawn, leaving an unanswered warning for Rajashekhara.",
-  "completed_episodes": []
+  "last_cliffhanger": "The cracked seal reveals a missing artifact, leaving Rajashekhara to question Somashekhara's hidden loyalties before the final eclipse.",
+  "completed_episodes": [
+    {
+      "episode": 1,
+      "video_id": "NMne3bsnwBM",
+      "title_kn": "Ep 1 | ನಾಗಲೋಕದ ಬಿರುಕು #Shorts",
+      "privacy": "private"
+    }
+  ]
 }

@@ -1,7 +1,13 @@
 {
-  "current_episode": 1,
+  "current_episode": 2,
   "loka": "Naga Loka",
   "active_bonds": "Rajashekhara and Nagasundari hide a past failure; Rajashekhara owes Somashekha a survival debt but suspects him.",
-  "last_cliffhanger": "During the eclipse, the sacred seal beneath Naga Loka cracked and the palace key vanished.",
-  "completed_episodes": []
+  "last_cliffhanger": "Somashekhara reveals he holds the missing key, demanding blood payment for the past.",
+  "completed_episodes": [
+    {
+      "episode": 1,
+      "video_id": "paTjrQ7voQ8",
+      "title_kn": "ಮಹಾಸರ್ಪದ ಒಡಕು #Shorts"
+    }
+  ]
 }

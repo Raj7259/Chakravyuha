@@ -1,17 +1,23 @@
 {
-  "current_episode": 2,
+  "current_episode": 3,
   "loka": "Naga Loka",
   "active_bonds": [
     "Rajashekhara is bound by a sacred oath to guard the subterranean seal",
     "Nagasundari suspects an inner betrayal inside the court",
     "Somashekhara's loyalty remains untested as the eclipse deepens"
   ],
-  "last_cliffhanger": "The cracked seal reveals a missing artifact, leaving Rajashekhara to question Somashekhara's hidden loyalties before the final eclipse.",
+  "last_cliffhanger": "As the serpent throne trembles, a dark figure emerges from the shadows, claiming ownership of the missing artifact.",
   "completed_episodes": [
     {
       "episode": 1,
       "video_id": "NMne3bsnwBM",
       "title_kn": "Ep 1 | ನಾಗಲೋಕದ ಬಿರುಕು #Shorts",
+      "privacy": "private"
+    },
+    {
+      "episode": 2,
+      "video_id": "GwBpJVMfxFs",
+      "title_kn": "Ep 2 | ಸಾವಿನ ಮುದ್ರೆ ಮತ್ತು ವಿಷದ ನೆರಳು #Shorts",
       "privacy": "private"
     }
   ]

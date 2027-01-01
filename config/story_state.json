@@ -1,7 +1,11 @@
 {
   "current_episode": 1,
   "loka": "Naga Loka",
-  "active_bonds": "Rajashekhara and Nagasundari hide a past failure; Rajashekhara owes Somashekha a survival debt but suspects him.",
-  "last_cliffhanger": "During the eclipse, the sacred seal beneath Naga Loka cracked and the palace key vanished.",
+  "active_bonds": [
+    "Rajashekhara is bound by a sacred oath to guard the subterranean seal",
+    "Nagasundari suspects an inner betrayal inside the court",
+    "Somashekhara's loyalty remains untested as the eclipse deepens"
+  ],
+  "last_cliffhanger": "The ancient seal in Naga Loka cracked before dawn, leaving an unanswered warning for Rajashekhara.",
   "completed_episodes": []
 }

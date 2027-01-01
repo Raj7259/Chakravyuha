@@ -1,0 +1,14 @@
+{
+  "MALE": {
+    "voice": "kn-IN-GaganNeural",
+    "rate": "-4%",
+    "pitch": "-2Hz",
+    "pause_after": 0.5
+  },
+  "FEMALE": {
+    "voice": "kn-IN-SapnaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "pause_after": 0.5
+  }
+}
